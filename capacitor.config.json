@@ -1,0 +1,6 @@
+{
+  "appId": "com.rexaccounting.app",
+  "appName": "REX Accounting",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
